@@ -1,0 +1,13 @@
+BEARKAT IPTV PRO
+Copyright (c) 2027 Chaen Tidsuchon
+
+This app includes unmodified builds of the following open source software, taken from
+mpv-android release 2025-12-27 (https://github.com/mpv-android/mpv-android):
+
+  mpv 0.41 (libmpv)        GNU GPL version 2 or later   https://mpv.io
+  FFmpeg                   GNU GPL version 3 or later   https://ffmpeg.org
+  mpv-android libplayer    MIT                          https://github.com/mpv-android/mpv-android
+  LLVM libc++              Apache 2.0 with LLVM exceptions
+
+Their complete source code is available at the addresses above. Anyone who receives this app may also
+request the source code of the app that is combined with these libraries, under the GNU GPL.
