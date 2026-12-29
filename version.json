@@ -1,7 +1,7 @@
 {
- "code": 4,
- "name": "1.3",
- "file": "BEARKAT-IPTV-PRO-1.3.apk",
- "sha256": "79e6e08a7052b7bb375d2345db32da5cd5aefcbc94e5a1a737337aa28613f0c7",
- "notes": "At least 90 seconds of buffer, growing to 5 minutes. Channels open at once and the buffer fills while you watch."
+ "code": 5,
+ "name": "1.4",
+ "file": "BEARKAT-IPTV-PRO-1.4.apk",
+ "sha256": "e7910926a4b905cb5c5d7c2593f3822bb20f1970bc55b2f6d0eef4b7db23893c",
+ "notes": "Multiscreen with 1, 4, 8 or 16 channels, with a test of what your TV can handle. Press Back twice, or Settings > Exit, to close the app. Buffer of at least 60 seconds, up to 5 minutes."
 }
