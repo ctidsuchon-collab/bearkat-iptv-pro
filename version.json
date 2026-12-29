@@ -1,7 +1,7 @@
 {
- "code": 5,
- "name": "1.4",
- "file": "BEARKAT-IPTV-PRO-1.4.apk",
- "sha256": "e7910926a4b905cb5c5d7c2593f3822bb20f1970bc55b2f6d0eef4b7db23893c",
- "notes": "Multiscreen with 1, 4, 8 or 16 channels, with a test of what your TV can handle. Press Back twice, or Settings > Exit, to close the app. Buffer of at least 60 seconds, up to 5 minutes."
+ "code": 6,
+ "name": "1.5",
+ "file": "BEARKAT-IPTV-PRO-1.5.apk",
+ "sha256": "8dff0ccd9971d6335607c058be5dd7ec56cf5f555844a6c28ebe6c7239a86fa5",
+ "notes": "Multiscreen now shows 1, 2, 3 or 4 channels and is tuned to keep 4 streams steady: downloads take turns, picture quality is shared out to fit your connection, and slow pictures are made lighter instead of stopping."
 }
