@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "1.7",
- "file": "BEARKAT-IPTV-PRO-1.7.apk",
- "sha256": "484f52d2aad51b6d8ac0d406e81dce3c5f60f4e79382f319fd865a7b64627af7",
- "notes": "Multiscreen: fast 50 and 60 fps channels are halved to 25 or 30 before they reach the TV's video chip, so that four channels fit. Slow channels are eased step by step before the app gives up."
+ "code": 9,
+ "name": "1.8",
+ "file": "BEARKAT-IPTV-PRO-1.8.apk",
+ "sha256": "9e3f535173b459e252e43ff89b642df7439b7815ae982f7a5560955b23f17ca6",
+ "notes": "Multiscreen now finds the best setup for each TV by itself: it tries up to five ways of sharing the work, measures them and keeps the best. It no longer closes while the channels can still be watched."
 }
