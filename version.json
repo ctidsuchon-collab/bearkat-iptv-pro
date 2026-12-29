@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "1.6",
- "file": "BEARKAT-IPTV-PRO-1.6.apk",
- "sha256": "d9df3dd231e130894db6ce32b00659b0d04a3c28e334466e3e9ba66d78ba331e",
- "notes": "Steadier multiscreen with 3 and 4 channels, sound comes on within about a second, channel changes no longer show the old picture, new Standard buffering for quicker channel changes, and Change channels starts with an empty selection."
+ "code": 8,
+ "name": "1.7",
+ "file": "BEARKAT-IPTV-PRO-1.7.apk",
+ "sha256": "484f52d2aad51b6d8ac0d406e81dce3c5f60f4e79382f319fd865a7b64627af7",
+ "notes": "Multiscreen: fast 50 and 60 fps channels are halved to 25 or 30 before they reach the TV's video chip, so that four channels fit. Slow channels are eased step by step before the app gives up."
 }
