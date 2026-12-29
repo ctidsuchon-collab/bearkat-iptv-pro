@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "1.5",
- "file": "BEARKAT-IPTV-PRO-1.5.apk",
- "sha256": "8dff0ccd9971d6335607c058be5dd7ec56cf5f555844a6c28ebe6c7239a86fa5",
- "notes": "Multiscreen now shows 1, 2, 3 or 4 channels and is tuned to keep 4 streams steady: downloads take turns, picture quality is shared out to fit your connection, and slow pictures are made lighter instead of stopping."
+ "code": 7,
+ "name": "1.6",
+ "file": "BEARKAT-IPTV-PRO-1.6.apk",
+ "sha256": "d9df3dd231e130894db6ce32b00659b0d04a3c28e334466e3e9ba66d78ba331e",
+ "notes": "Steadier multiscreen with 3 and 4 channels, sound comes on within about a second, channel changes no longer show the old picture, new Standard buffering for quicker channel changes, and Change channels starts with an empty selection."
 }
